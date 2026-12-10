@@ -1,0 +1,42 @@
+.inscription-formulaire {
+    max-width: 450px;
+}
+
+.indication {
+    font-size: 14px;
+    color: #666;
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
+.consentement {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.consentement input {
+    margin-top: 5px;
+}
+
+.consentement label {
+    font-size: 14px;
+}
+
+.information-donnees {
+    font-size: 14px;
+    color: #666;
+}
+
+.inscription-connexion {
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+    .inscription-formulaire {
+        padding: 15px;
+    }
+}

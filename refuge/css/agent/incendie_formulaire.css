@@ -1,0 +1,14 @@
+/* Agent : déclarer / modifier un incendie (agent/incendie-form.html) */
+
+.formulaire-incendie {
+    max-width: 900px;
+}
+
+/* Avertissement doublon */
+.formulaire-incendie .alerte {
+    margin-bottom: 25px;
+}
+
+.formulaire-incendie .alerte .champ-case {
+    margin: 10px 0 0;
+}

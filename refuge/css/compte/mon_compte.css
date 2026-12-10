@@ -1,0 +1,18 @@
+/* Compte : gérer mon compte (compte/mon-compte.html) */
+
+.compte-grille {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.compte-grille .bloc p {
+    margin-top: 0;
+}
+
+@media (max-width: 800px) {
+    .compte-grille {
+        grid-template-columns: 1fr;
+    }
+}

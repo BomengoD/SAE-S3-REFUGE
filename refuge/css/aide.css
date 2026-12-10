@@ -1,0 +1,56 @@
+.aide-contenu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.aide-card {
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.aide-card h2 {
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #f8f9fa;
+    padding: 15px;
+    margin: 0;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.aide-body {
+    padding: 20px;
+}
+
+.aide-body i {
+    margin-right: 5px;
+}
+
+.aide-body label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.aide-body textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+    margin-bottom: 10px;
+}
+
+.aide-body .bouton {
+    width: auto;
+    padding: 7px 15px;
+}
+
+@media (max-width: 900px) {
+    .aide-contenu {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}

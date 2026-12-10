@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trouver un centre d'accueil - REFUGE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/centres.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navigation">
+        <a href="index.html" class="logo">
+            <i class="bi bi-fire"></i> REFUGE
+        </a>
+        <details class="menu">
+            <summary>Menu</summary>
+            <div class="liens">
+                <a href="index.html">Carte</a>
+                <a href="centres.html" class="actif">Trouver un centre</a>
+                <a href="alertes.html">Alertes</a>
+                <a href="aide.html">Aide</a>
+                <a href="connexion.html">Connexion</a>
+                <a href="inscription.html" class="inscription">Inscription</a>
+            </div>
+        </details>
+
+        <div class="navigation-liens">
+            <a href="index.html">Carte</a>
+            <a href="centres.html" class="actif">Trouver un centre</a>
+            <a href="alertes.html">Alertes</a>
+            <a href="aide.html">Aide</a>
+        </div>
+
+        <div class="compte">
+            <a href="connexion.html">Connexion</a>
+            <a href="inscription.html" class="inscription">Inscription</a>
+        </div>
+    </nav>
+
+    <main class="centres-contenu">
+        <h1>Trouver un centre d'accueil</h1>
+        <div class="centres-grille">
+            <form class="filtres-centres" action="centres.html" method="get">
+                <button type="button" class="bouton bouton-position">
+                    <i class="bi bi-geo-alt"></i> Ma position
+                </button>
+                <div class="champ-centre">
+                    <label for="commune">Adresse ou commune</label>
+                    <input type="search"
+                           id="commune"
+                           name="commune"
+                           placeholder="Ex. Longueau">
+                </div>
+
+                <h2>Mes besoins</h2>
+                <div class="filtre">
+                    <input type="checkbox" id="pmr" name="pmr">
+                    <label for="pmr">Accessible PMR</label>
+                </div>
+                <div class="filtre">
+                    <input type="checkbox" id="ani" name="ani">
+                    <label for="ani">Accueil des animaux</label>
+                </div>
+                <div class="filtre">
+                    <input type="checkbox" id="enf" name="enf">
+                    <label for="enf">Accueil des enfants</label>
+                </div>
+                <div class="filtre">
+                    <input type="checkbox" id="res" name="res">
+                    <label for="res">Restauration</label>
+                </div>
+                <div class="champ-centre">
+                    <label for="tri">Trier par</label>
+                    <select id="tri" name="tri">
+                        <option value="distance">Distance</option>
+                        <option value="places">Places disponibles</option>
+                        <option value="pertinence">Pertinence</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="bouton"> Rechercher </button>
+            </form>
+
+            <section class="resultats-centres">
+                <p class="nombre-centres"> 3 centres proposés (les centres fermés ne sont pas affichés).
+                </p>
+
+                <article class="centre-card">
+                    <div class="centre-entete">
+                        <h2>
+                            Salle des Fêtes
+                            <small>- Longueau</small>
+                        </h2>
+                        <span class="statut ouvert">
+                            <i class="bi bi-check-circle"></i> OUVERT
+                        </span>
+                    </div>
+                    <p>
+                        <i class="bi bi-signpost-split"></i> ≈ 4,8 km · <strong>23</strong> places disponibles sur 120
+                    </p>
+
+                    <div class="services">
+                        <span class="service service-ok">
+                            <i class="bi bi-check-circle"></i> PMR
+                        </span>
+                        <span class="service service-non">
+                            <i class="bi bi-x-circle"></i> Animaux
+                        </span>
+                        <span class="service service-ok">
+                            <i class="bi bi-check-circle"></i> Sanitaires
+                        </span>
+                        <span class="service service-ok">
+                            <i class="bi bi-check-circle"></i> Repas
+                        </span>
+                    </div>
+
+                    <p class="mise-a-jour">
+                        <i class="bi bi-clock"></i> mis à jour il y a 12 minutes
+                    </p>
+                    <a href="detail_centre.html?id=CA-001" class="lien-centre">
+                        <i class="bi bi-info-circle"></i> Voir la fiche
+                    </a>
+                </article>
+
+                <article class="centre-card">
+                    <div class="centre-entete">
+                        <h2> Gymnase municipal <small>- Cagny</small>
+                        </h2>
+                        <span class="statut ouvert">
+                            <i class="bi bi-check-circle"></i> OUVERT
+                        </span>
+                    </div>
+                    <p>
+                        <i class="bi bi-signpost-split"></i> ≈ 7,1 km · <strong>110</strong> places disponibles sur 250
+                    </p>
+
+                    <div class="services">
+                        <span class="service service-non">
+                            <i class="bi bi-x-circle"></i> PMR
+                        </span>
+                        <span class="service service-non">
+                            <i class="bi bi-x-circle"></i> Animaux
+                        </span>
+                        <span class="service service-ok">
+                            <i class="bi bi-check-circle"></i> Sanitaires
+                        </span>
+                        <span class="service service-non">
+                            <i class="bi bi-x-circle"></i> Repas
+                        </span>
+                    </div>
+                    <p class="mise-a-jour">
+                        <i class="bi bi-clock"></i> mis à jour il y a 35 minutes
+                    </p>
+                    <a href="detail_centre.html?id=CA-002" class="lien-centre">
+                        <i class="bi bi-info-circle"></i> Voir la fiche
+                    </a>
+                </article>
+
+                <article class="centre-card">
+                    <div class="centre-entete">
+                        <h2> Gymnase Ailly-sur-Noye <small>- Ailly-sur-Noye</small>
+                        </h2>
+                        <span class="statut complet">
+                            <i class="bi bi-exclamation-circle"></i> COMPLET
+                        </span>
+                    </div>
+                    <p>
+                        <i class="bi bi-signpost-split"></i> ≈ 12,3 km · <strong>0</strong> places disponibles sur 80
+                    </p>
+
+                    <div class="services">
+                        <span class="service service-ok">
+                            <i class="bi bi-check-circle"></i> PMR
+                        </span>
+                        <span class="service service-ok">
+                            <i class="bi bi-check-circle"></i> Animaux
+                        </span>
+                        <span class="service service-ok">
+                            <i class="bi bi-check-circle"></i> Sanitaires
+                        </span>
+                        <span class="service service-ok">
+                            <i class="bi bi-check-circle"></i> Repas
+                        </span>
+                    </div>
+
+                    <p class="mise-a-jour ancienne">
+                        <i class="bi bi-clock"></i> mis à jour il y a 22 heures
+                        <span class="information-ancienne"> Information ancienne
+                        </span>
+                    </p>
+
+                    <a href="detail_centre.html?id=CA-003" class="lien-centre">
+                        <i class="bi bi-info-circle"></i> Voir la fiche
+                    </a>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <span>
+            REFUGE - Groupe 07 - SAE BUT2 S3 - IUT Amiens 2026/2027
+        </span>
+        <div>
+            <a href="legal.html">Légal et vie privée</a>
+            <a href="aide.html">Aide</a>
+            <a href="plan.html">Plan du site</a>
+        </div>
+    </footer>
+</body>
+</html>

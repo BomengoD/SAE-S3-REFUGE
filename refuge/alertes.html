@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alertes de mon secteur - REFUGE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/alertes.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navigation">
+        <a href="index.html" class="logo">
+            <i class="bi bi-fire"></i> REFUGE
+        </a>
+        <details class="menu">
+            <summary>Menu</summary>
+            <div class="liens">
+                <a href="index.html">Carte</a>
+                <a href="centres.html">Trouver un centre</a>
+                <a href="alertes.html" class="actif">Alertes</a>
+                <a href="aide.html">Aide</a>
+                <a href="connexion.html">Connexion</a>
+                <a href="inscription.html" class="inscription">Inscription</a>
+            </div>
+        </details>
+
+        <div class="navigation-liens">
+            <a href="index.html">Carte</a>
+            <a href="centres.html">Trouver un centre</a>
+            <a href="alertes.html" class="actif">Alertes</a>
+            <a href="aide.html">Aide</a>
+        </div>
+
+        <div class="compte">
+            <a href="connexion.html">Connexion</a>
+            <a href="inscription.html" class="inscription">Inscription</a>
+        </div>
+    </nav>
+
+    <main class="alertes-contenu">
+        <h1>Alertes de mon secteur</h1>
+        <form class="recherche-alertes" action="alertes.html" method="get">
+            <div class="champ-recherche">
+                <label for="q">Mon secteur (adresse ou commune)</label>
+                <input type="search"
+                        id="commune"
+                        name="commune"
+                        placeholder="Ex. Ailly-sur-Noye">
+            </div>
+
+            <div class="boutons-recherche">
+                <button type="submit" class="bouton"> Afficher
+                </button>
+
+                <button type="button" class="bouton bouton-secondaire">
+                    <i class="bi bi-geo-alt"></i> Ma position
+                </button>
+            </div>
+        </form>
+
+        <section class="liste-alertes">
+            <article class="alerte alerte-danger">
+                <div class="alerte-titre">
+                    <i class="bi bi-shield-exclamation"></i> CONSIGNE OFFICIELLE - Évacuation du village
+                </div>
+                <p>
+                    Rejoignez la Salle des Fêtes de Longueau.
+                </p>
+                <small>
+                    Émetteur : Collectivité · publié il y a 12 minutes
+                </small>
+                <a href="detail_alerte.html" class="lien-detail">
+                    Voir le détail →
+                </a>
+            </article>
+
+            <article class="alerte alerte-orange">
+                <div class="alerte-titre">
+                    <i class="bi bi-exclamation-triangle"></i> ALERTE - Incendie de forêt
+                </div>
+                <p>
+                    Fumées importantes, évitez la zone.
+                </p>
+                <small>
+                    Émetteur : Collectivité · publié il y a 12 minutes
+                </small>
+                <a href="detail_alerte.html" class="lien-detail">
+                    Voir le détail →
+                </a>
+            </article>
+
+            <article class="alerte alerte-warning">
+                <div class="alerte-titre">
+                    <i class="bi bi-lightbulb"></i> RECOMMANDATION - Fenêtres fermées
+                </div>
+                <p>
+                    Restez à distance de la zone.
+                </p>
+                <small>
+                    Émetteur : Collectivité · publié il y a 12 minutes
+                </small>
+                <a href="detail_alerte.html" class="lien-detail">
+                    Voir le détail →
+                </a>
+            </article>
+
+            <article class="alerte alerte-info">
+                <div class="alerte-titre">
+                    <i class="bi bi-info-circle"></i>
+                    INFORMATION - Ouverture de centres
+                </div>
+                <p>
+                    Trois centres sont ouverts.
+                </p>
+                <small>
+                    Émetteur : Collectivité · publié il y a 12 minutes
+                </small>
+                <a href="detail_alerte.html" class="lien-detail">
+                    Voir le détail →
+                </a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <span>
+            REFUGE - Groupe 07 - SAE BUT2 S3 - IUT Amiens 2026/2027
+        </span>
+        <div>
+            <a href="legal.html">Légal et vie privée</a>
+            <a href="aide.html">Aide</a>
+            <a href="plan.html">Plan du site</a>
+        </div>
+    </footer>
+</body>
+</html>

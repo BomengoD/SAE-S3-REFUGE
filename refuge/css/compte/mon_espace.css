@@ -1,0 +1,36 @@
+/* Compte : mon espace (compte/mon-espace.html) */
+
+.espace-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.espace-carte {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 30px 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    color: #212529;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.espace-carte:hover {
+    border-color: var(--refuge);
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.12);
+}
+
+.espace-carte i {
+    font-size: 40px;
+    color: var(--refuge);
+}
+
+.espace-carte h2 {
+    margin: 0;
+    font-size: 17px;
+}

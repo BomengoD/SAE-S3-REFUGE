@@ -1,0 +1,95 @@
+/* Créer / modifier un agent (creer_agent) */
+
+#contenu {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+#contenu h1 {
+    color: var(--refuge);
+}
+
+/* Fil d'Ariane */
+.fil-ariane {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.fil-ariane a {
+    color: var(--refuge);
+    text-decoration: none;
+}
+
+.fil-ariane a:hover {
+    text-decoration: underline;
+}
+
+/* Formulaire */
+.form-agent {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Compte actif */
+.champ-actif {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.champ-actif input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--refuge);
+    cursor: pointer;
+}
+
+.champ-actif label {
+    cursor: pointer;
+}
+
+/* Boutons */
+.boutons-formulaire {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.bouton-annuler {
+    padding: 10px 18px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    background-color: white;
+    color: #333;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.bouton-annuler:hover {
+    background-color: #eee;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+    #contenu {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .form-agent {
+        padding: 18px;
+    }
+
+    .boutons-formulaire {
+        flex-direction: column;
+    }
+
+    .bouton-enregistrer,
+    .bouton-annuler {
+        text-align: center;
+    }
+}

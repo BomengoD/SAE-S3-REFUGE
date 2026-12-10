@@ -1,0 +1,9 @@
+/* Compte : mes zones d'intérêt (compte/zones.html) */
+
+.tableau-zones td:first-child {
+    font-weight: bold;
+}
+
+.tableau-zones td:nth-child(3) {
+    white-space: nowrap;
+}

@@ -1,0 +1,40 @@
+.detail-contenu {
+    max-width: 1200px;
+}
+
+.detail-grille {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.informations-alerte, .carte-alerte {
+    overflow: hidden;
+}
+
+.informations-alerte h2, .carte-alerte h2 {
+    font-size: 20px;
+    padding: 15px;
+    margin: 0;
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+}
+
+.tableau-alerte th {
+    background-color: #eee;
+}
+
+@media (max-width: 800px) {
+    .detail-grille {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-contenu {
+        width: 95%;
+    }
+
+    .tableau-alerte th, .tableau-alerte td {
+        padding: 8px;
+    }
+}

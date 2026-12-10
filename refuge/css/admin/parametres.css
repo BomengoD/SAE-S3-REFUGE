@@ -1,0 +1,32 @@
+/* Admin : paramètres généraux (admin/parametres.html) */
+
+.contenu {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+    min-height: 70vh;
+}
+
+.contenu h1 {
+    color: var(--refuge);
+    margin-bottom: 30px;
+}
+
+.formulaire-parametres {
+    max-width: 650px;
+}
+
+.actions-formulaire {
+    margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contenu {
+        padding: 20px 10px;
+    }
+
+    .formulaire-parametres {
+        padding: 18px;
+    }
+}

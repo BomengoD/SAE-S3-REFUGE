@@ -1,0 +1,16 @@
+/* Agent : caractéristiques d'un centre (agent/centre-caracteristiques.html) */
+
+.formulaire-caracteristiques {
+    max-width: 600px;
+}
+
+.formulaire-caracteristiques .champ-case {
+    padding: 10px 12px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.formulaire-caracteristiques .champ-case:hover {
+    background-color: #f8f8f8;
+}

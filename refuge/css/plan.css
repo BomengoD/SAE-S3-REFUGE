@@ -1,0 +1,48 @@
+avertissement {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.plan-grille {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.plan-section {
+    padding: 20px;
+}
+
+.plan-section h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.plan-section ul {
+    padding-left: 20px;
+}
+
+.plan-section li {
+    margin-bottom: 10px;
+}
+
+.plan-section a {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+.plan-section a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 1000px) {
+    .plan-grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .plan-grille {
+        grid-template-columns: 1fr;
+    }
+}

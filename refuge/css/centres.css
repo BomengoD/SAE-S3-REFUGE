@@ -1,0 +1,126 @@
+.centres-contenu {
+    max-width: 1200px;
+}
+
+.centres-grille {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.filtres-centres, .centre-card {
+    padding: 20px;
+}
+
+.filtres-centres h2 {
+    font-size: 18px;
+    margin: 20px 0 12px;
+}
+
+.bouton-position {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.champ-centre {
+    margin-bottom: 20px;
+}
+
+.filtre {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.filtre input {
+    accent-color: var(--refuge);
+}
+
+.nombre-centres {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.resultats-centres {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.centre-entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.centre-entete h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.centre-entete small {
+    color: #666;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.statut {
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.mise-a-jour {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.ancienne {
+    color: #dc3545;
+}
+
+.information-ancienne {
+    display: inline-block;
+    padding: 4px 7px;
+    background-color: #f8d7da;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.lien-centre {
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1px solid var(--refuge);
+    border-radius: 6px;
+    color: var(--refuge);
+    text-decoration: none;
+}
+
+.lien-centre:hover {
+    background-color: var(--refuge);
+    color: white;
+}
+
+@media (max-width: 850px) {
+    .centres-grille {
+        grid-template-columns: 1fr;
+    }
+
+    .centres-contenu {
+        width: 95%;
+    }
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mes zones d'intérêt – REFUGE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/compte/zones.css" rel="stylesheet">
+</head>
+
+<body>
+    <a class="lien-accessibilite" href="#contenu"> Aller au contenu
+    </a>
+    <nav class="navigation">
+        <a class="logo" href="../index.html">
+            <i class="bi bi-fire"></i> REFUGE
+        </a>
+
+        <details class="menu">
+            <summary>Menu</summary>
+            <div class="liens">
+                <a href="../index.html">Carte</a>
+                <a href="../centres.html">Trouver un centre</a>
+                <a href="../alertes.html">Alertes</a>
+                <a href="../aide.html">Aide</a>
+                <a class="actif" href="../compte/mon-espace.html">Mon espace</a>
+                <a href="../connexion.html">Déconnexion</a>
+            </div>
+        </details>
+
+        <div class="navigation-liens">
+            <a href="../index.html">Carte</a>
+            <a href="../centres.html">Trouver un centre</a>
+            <a href="../alertes.html">Alertes</a>
+            <a href="../aide.html">Aide</a>
+        </div>
+
+        <div class="compte">
+            <a class="actif" href="../compte/mon-espace.html">Mon espace</a>
+            <a href="../connexion.html">Déconnexion</a>
+        </div>
+    </nav>
+
+    <main id="contenu" class="contenu">
+        <div class="fil-ariane">
+            <a href="../index.html">Accueil</a>
+            <span>/</span>
+            <a href="../compte/mon-espace.html">Mon espace</a>
+            <span>/</span>
+            <span>Mes zones d'intérêt</span>
+        </div>
+
+        <h1>Mes zones d'intérêt</h1>
+
+        <div class="barre-actions">
+            <a href="zone-form.html" class="bouton-principal">
+                <i class="bi bi-plus-circle"></i> Ajouter une zone
+            </a>
+        </div>
+
+        <div class="tableau-container">
+            <table class="tableau tableau-zones">
+                <thead>
+                    <tr>
+                        <th>Nom</th>
+                        <th>Commune</th>
+                        <th>Rayon</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Domicile</td>
+                        <td>Amiens</td>
+                        <td>5 km</td>
+                        <td>
+                            <div class="actions">
+                                <a href="zone-form.html" class="bouton-contour">
+                                    <i class="bi bi-pencil"></i> Modifier
+                                </a>
+                                <button type="button" class="bouton-contour-danger" onclick="ouvrirModal('modal-zone')">
+                                    <i class="bi bi-trash"></i> Supprimer
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Travail</td>
+                        <td>Longueau</td>
+                        <td>3 km</td>
+                        <td>
+                            <div class="actions">
+                                <a href="zone-form.html" class="bouton-contour">
+                                    <i class="bi bi-pencil"></i> Modifier
+                                </a>
+                                <button type="button" class="bouton-contour-danger" onclick="ouvrirModal('modal-zone')">
+                                    <i class="bi bi-trash"></i> Supprimer
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="modal" id="modal-zone" role="dialog" aria-modal="true" aria-labelledby="modal-zone-titre">
+            <div class="modal-contenu">
+                <h2 id="modal-zone-titre">Supprimer la zone ?</h2>
+                <p>Vous ne recevrez plus d'alertes pour cette zone.</p>
+                <div class="modal-actions">
+                    <button type="button" class="bouton-annuler" onclick="fermerModal('modal-zone')"> Annuler
+                    </button>
+                    <a href="#" class="bouton-confirmer"> Supprimer
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pied-page">
+        <span>REFUGE – Groupe 07 – SAE BUT2 S3 – IUT Amiens 2026/2027</span>
+        <div>
+            <a href="../legal.html">Légal et vie privée</a>
+            <span>·</span>
+            <a href="../aide.html">Aide</a>
+            <span>·</span>
+            <a href="../plan.html">Plan du site</a>
+        </div>
+    </footer>
+
+    <script src="../js/modal.js"></script>
+</body>
+</html>

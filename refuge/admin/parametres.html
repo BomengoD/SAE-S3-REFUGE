@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paramètres généraux – REFUGE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/admin/parametres.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navigation">
+        <a class="logo" href="../admin/index.html">
+            <i class="bi bi-fire"></i> REFUGE
+            <span class="badge-admin">Admin</span>
+        </a>
+        <details class="menu">
+            <summary>Menu</summary>
+            <div class="liens">
+                <a href="../admin/index.html">Comptes agents</a>
+                <a href="../agent/index.html">Espace agent</a>
+                <a href="../admin/parametres.html">Paramètres</a>
+                <a href="../index.html">Site public</a>
+                <a href="../connexion.html">Déconnexion</a>
+            </div>
+        </details>
+        <div class="navigation-liens">
+            <a href="../admin/index.html">Comptes agents</a>
+            <a href="../agent/index.html">Espace agent</a>
+            <a class="active" href="../admin/parametres.html">Paramètres</a>
+            <a href="../index.html">Site public</a>
+            <a href="../connexion.html">Déconnexion</a>
+        </div>
+    </nav>
+
+    <main class="contenu">
+        <h1>Paramètres généraux</h1>
+        <form class="formulaire-parametres" action="#" method="post">
+            <div class="champ">
+                <label for="seuil"> Seuil « information ancienne » (heures)
+                </label>
+                <input
+                    type="number"
+                    id="seuil"
+                    name="seuil"
+                    min="1"
+                    value="6"
+                    required>
+                <p class="description"> Détermine à partir de combien d'heures une information est considérée comme ancienne.
+                </p>
+            </div>
+
+            <div class="champ">
+                <label for="sess"> Durée de session (minutes)
+                </label>
+                <input
+                    type="number"
+                    id="sess"
+                    name="sess"
+                    min="5"
+                    value="30"
+                    required>
+                <p class="description"> Durée avant expiration automatique de la session d'un utilisateur.
+                </p>
+            </div>
+
+            <div class="champ">
+                <label for="exo"> Libellé du mode exercice
+                </label>
+                <input
+                    type="text"
+                    id="exo"
+                    name="exo"
+                    value="EXERCICE SAE"
+                    required>
+                <p class="description"> Texte affiché lorsque le site fonctionne en mode exercice.
+                </p>
+            </div>
+
+            <div class="actions-formulaire">
+                <button type="submit" class="bouton-enregistrer">
+                    <i class="bi bi-check-circle"></i> Enregistrer
+                </button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <span>
+            REFUGE – Groupe 07 – SAE BUT2 S3 – IUT Amiens 2026/2027
+        </span>
+        <div>
+            <a href="../legal.html">Légal et vie privée</a> ·
+            <a href="../aide.html">Aide</a> ·
+            <a href="../plan.html">Plan du site</a>
+        </div>
+    </footer>
+</body>
+</html>

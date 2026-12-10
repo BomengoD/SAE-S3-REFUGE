@@ -1,0 +1,185 @@
+/* Admin : comptes agents (admin/index.html) */
+
+/* Contenu principal */
+.contenu {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+    min-height: 70vh;
+}
+
+.contenu h1 {
+    color: var(--refuge);
+    margin-bottom: 25px;
+}
+
+/* Bouton créer */
+.bouton-principal {
+    display: inline-block;
+    background-color: var(--refuge);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.bouton-principal:hover {
+    background-color: var(--refuge-hover);
+}
+
+/* Tableau */
+.tableau-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+.tableau-agents {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tableau-agents th {
+    background-color: var(--refuge);
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.tableau-agents td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tableau-agents tbody tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+.tableau-agents tbody tr:hover {
+    background-color: #f1e5e1;
+}
+
+/* Statuts */
+.statut {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.statut.actif {
+    background-color: #d1e7dd;
+    color: #146c43;
+}
+
+.statut.desactive {
+    background-color: #e2e3e5;
+    color: #41464b;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.bouton-modifier,
+.bouton-desactiver {
+    padding: 7px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.bouton-modifier {
+    background-color: white;
+    color: var(--refuge);
+    border: 1px solid var(--refuge);
+}
+
+.bouton-modifier:hover {
+    background-color: #f8f1e8;
+}
+
+.bouton-desactiver {
+    background-color: white;
+    color: #dc3545;
+    border: 1px solid #dc3545;
+}
+
+.bouton-desactiver:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Fenêtre de confirmation */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.modal-contenu {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.modal-contenu h2 {
+    color: var(--refuge);
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.bouton-annuler,
+.bouton-confirmer {
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.bouton-annuler {
+    background-color: white;
+    border: 1px solid #6c757d;
+    color: #6c757d;
+}
+
+.bouton-confirmer {
+    background-color: #dc3545;
+    border: 1px solid #dc3545;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contenu {
+        padding: 20px 10px;
+    }
+
+    .tableau-agents {
+        font-size: 14px;
+    }
+
+    .tableau-agents th,
+    .tableau-agents td {
+        padding: 8px;
+    }
+}

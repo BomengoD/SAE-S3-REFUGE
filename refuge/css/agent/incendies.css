@@ -1,0 +1,51 @@
+/* Agent : gestion des incendies (agent/incendies.html) */
+
+.tableau-incendies td:first-child {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Niveau */
+.niveau {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.niveau-faible {
+    background-color: #d1e7dd;
+    color: #146c43;
+}
+
+.niveau-moyen {
+    background-color: #fff3cd;
+    color: #664d03;
+}
+
+.niveau-eleve {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.niveau-critique {
+    background-color: #842029;
+    color: white;
+}
+
+/* État de l'incendie */
+.etat-en-cours {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.etat-maitrise {
+    background-color: #fff3cd;
+    color: #664d03;
+}
+
+.etat-cloture {
+    background-color: #6c757d;
+    color: white;
+}

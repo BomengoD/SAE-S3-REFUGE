@@ -1,0 +1,22 @@
+/* Agent : historique des alertes (agent/alertes-historique.html) */
+
+.tableau-historique td:first-child {
+    white-space: nowrap;
+}
+
+.action-historique {
+    font-weight: bold;
+}
+
+.action-publication {
+    color: #146c43;
+}
+
+.action-modification {
+    color: #0a58ca;
+}
+
+.retour {
+    margin-top: 20px;
+    margin-bottom: 0;
+}

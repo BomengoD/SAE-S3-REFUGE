@@ -1,0 +1,19 @@
+/* Agent : gestion des centres (agent/centres.html) */
+
+.tableau-centres td:first-child {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.tableau-centres .mise-a-jour {
+    margin: 0;
+}
+
+.tableau-centres .actions {
+    min-width: 200px;
+}
+
+/* Fenêtre « État / places » */
+#modal-etat .champ {
+    margin-bottom: 15px;
+}

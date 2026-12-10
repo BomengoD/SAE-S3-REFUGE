@@ -1,0 +1,18 @@
+/* Compte : mes centres mémorisés (compte/favoris.html) */
+
+.liste-favoris {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.centre-card {
+    padding: 20px;
+}
+
+.actions-favori {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
