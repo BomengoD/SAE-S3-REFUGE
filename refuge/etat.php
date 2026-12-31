@@ -16,5 +16,5 @@ echo json_encode([
     'connecte' => $connecte,
     'email' => $_SESSION['user_email'] ?? '',
     'role' => $role,
-    'espace_url' => ($espaceUrl !== null && $espaceUrl !== 'index.html') ? $espaceUrl : null,
+    'espace_url' => ($espaceUrl !== null && $espaceUrl !== 'index.php') ? $espaceUrl : null,
 ]);
