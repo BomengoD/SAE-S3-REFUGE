@@ -10,20 +10,39 @@
 
 .informations-centre h2, .occupation-centre h2 {
     font-size: 20px;
+    color: var(--refuge);
     margin-bottom: 20px;
 }
 
 .tableau-centre thead {
-    background-color: #f2f2f2;
+    background-color: var(--refuge);
+    color: white;
 }
 
 .etat-ouvert {
-    color: #155724;
-    background-color: #d4edda;
+    color: white;
+    background-color: #1B6B43;
     padding: 5px 10px;
     border-radius: 5px;
     font-weight: bold;
 }
+
+.etat-complet { 
+    color: #997404; 
+    background: #fff3cd; 
+    padding: 0.2rem 0.5rem; 
+    border-radius: 4px; 
+    font-weight: 600; 
+}
+
+.etat-ferme   { 
+    color: #495057; 
+    background: #e9ecef; 
+    padding: 0.2rem 0.5rem; 
+    border-radius: 4px; 
+    font-weight: 600; 
+}
+
 
 .barre-occupation {
     width: 100%;
@@ -36,9 +55,9 @@
 .barre-remplie {
     width: 81%;
     height: 100%;
-    background-color: #ffc107;
+    background-color: var(--accent);
     text-align: center;
-    color: #212529;
+    color: var(--texte);
     font-weight: bold;
 }
 
@@ -63,22 +82,23 @@
 }
 
 .bouton-favoris {
-    border: 1px solid #0d6efd;
-    color: #0d6efd;
+    background-color: white;
+    border: 1px solid var(--action);
+    color: var(--action);
 }
 
 .bouton-favoris:hover {
-    background-color: #0d6efd;
+    background-color: var(--action);
     color: white;
 }
 
 .bouton-retour {
-    background-color: #6c757d;
+    background-color: var(--refuge);
     color: white;
 }
 
 .bouton-retour:hover {
-    background-color: #565e64;
+    background-color: var(--texte);
 }
 
 @media (max-width: 768px) {
