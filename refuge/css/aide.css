@@ -5,8 +5,10 @@
 }
 
 .aide-card {
-    border: 1px solid #dee2e6;
-    border-radius: 5px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
     overflow: hidden;
     margin-bottom: 20px;
 }
@@ -14,10 +16,11 @@
 .aide-card h2 {
     font-size: 16px;
     font-weight: bold;
-    background-color: #f8f9fa;
+    color: var(--refuge);
+    background-color: var(--fond);
     padding: 15px;
     margin: 0;
-    border-bottom: 1px solid #dee2e6;
+    border-bottom: 1px solid #ddd;
 }
 
 .aide-body {
@@ -36,11 +39,16 @@
 .aide-body textarea {
     width: 100%;
     padding: 10px;
-    border: 1px solid #ced4da;
+    border: 1px solid #6B7280;
     border-radius: 5px;
-    font-family: Arial, sans-serif;
+    font-family: inherit;
     resize: vertical;
     margin-bottom: 10px;
+}
+
+.aide-body textarea:focus {
+    outline: 2px solid var(--action);
+    outline-offset: 1px;
 }
 
 .aide-body .bouton {
