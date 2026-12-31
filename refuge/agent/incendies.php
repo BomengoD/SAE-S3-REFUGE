@@ -85,7 +85,7 @@ $incidents = $pdo->query(
                 <a href="centres.php">Centres</a>
                 <a class="actif" href="incendies.php">Incendies</a>
                 <a href="alertes.php">Alertes</a>
-                <a href="../index.html">Site public</a>
+                <a href="../index.php">Site public</a>
                 <form method="post" action="../deconnexion.php" style="margin:0;">
                     <input type="hidden" name="csrf_token" value="<?= h($csrf) ?>">
                     <button type="submit" style="background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;">Déconnexion</button>
@@ -98,7 +98,7 @@ $incidents = $pdo->query(
             <a href="centres.php">Centres</a>
             <a class="actif" href="incendies.php">Incendies</a>
             <a href="alertes.php">Alertes</a>
-            <a href="../index.html">Site public</a>
+            <a href="../index.">Site public</a>
             <form method="post" action="../deconnexion.php" style="display:inline;margin:0;">
                 <input type="hidden" name="csrf_token" value="<?= h($csrf) ?>">
                 <button type="submit" style="background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;">Déconnexion</button>
