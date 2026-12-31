@@ -4,7 +4,7 @@ require __DIR__ . '/auth_core.php';
 require_post();
 $token = (string)($_POST['csrf_token'] ?? '');
 if (empty($_SESSION['csrf_token']) || !hash_equals((string)$_SESSION['csrf_token'], $token)) {
-    auth_page('Action refusée', 'Le formulaire a expiré. Rechargez la page puis réessayez.', '../index.html', 'Accueil', 403);
+    auth_page('Action refusée', 'Le formulaire a expiré. Rechargez la page puis réessayez.', 'index.html', 'Accueil', 403);
 }
 $_SESSION = [];
 if (ini_get('session.use_cookies')) {
@@ -14,3 +14,5 @@ if (ini_get('session.use_cookies')) {
 session_destroy();
 header('Location: connexion.html', true, 303);
 exit;
+?>
+<input type="hidden" name="csrf_token" value="<?= htmlspecialchars($csrf, ENT_QUOTES, 'UTF-8') ?>">
