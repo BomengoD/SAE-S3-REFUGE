@@ -1,6 +1,12 @@
 :root {
-    --refuge: #8c2f1b;
-    --refuge-hover: #5e1f12;
+    /* Charte A : fidèle au logo */
+    --refuge: #1F2A48;        /* principal : bleu nuit */
+    --action: #B3440F;        /* boutons et liens : orange foncé */
+    --action-hover: #8F350B;
+    --accent: #F4B73B;        /* jaune : jamais en texte sur blanc */
+    --fond: #F7F7F5;
+    --texte: #1B2236;
+    --danger: #A61B1B;
 }
 
 * {
@@ -10,8 +16,8 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    color: #212529;
-    background-color: white;
+    color: var(--texte);
+    background-color: var(--fond);
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -19,7 +25,7 @@ body {
 
 a {
     text-decoration: none;
-    color: var(--refuge);
+    color: var(--action);
 }
 
 .navigation {
@@ -49,7 +55,7 @@ a {
 }
 
 .navigation-liens a:hover, .compte a:hover {
-    color: #ddd;
+    color: var(--accent);
 }
 
 .actif, .active {
@@ -112,20 +118,21 @@ main {
 
 .alerte a {
     color: var(--refuge);
+    text-decoration: underline;
 }
 
 .bouton {
     width: 100%;
     padding: 10px;
-    background-color: var(--refuge);
+    background-color: var(--action);
     color: white;
-    border: 1px solid var(--refuge);
+    border: 1px solid var(--action);
     border-radius: 5px;
     cursor: pointer;
 }
 
 .bouton:hover {
-    background-color: var(--refuge-hover);
+    background-color: var(--action-hover);
 }
 
 form label {
@@ -140,18 +147,27 @@ form label {
 }
 
 .ouvert {
-    background-color: #d1e7dd;
-    color: #146c43;
+    background-color: #1B6B43;
+    color: white;
 }
 
 .complet {
-    background-color: #fff3cd;
-    color: #664d03;
+    background-color: #855000;
+    color: white;
 }
 
 .ferme {
-    background-color: #6c757d;
+    background-color: var(--danger);
     color: white;
+}
+
+/* Symboles : le statut ne dépend pas que de la couleur */
+.ouvert::before { content: "● "; }
+.complet::before { content: "▲ "; }
+.ferme::before { content: "✕ "; }
+
+.navigation-liens a.actif, .navigation-liens a.active {
+    border-bottom: 3px solid var(--accent);
 }
 
 #map {
@@ -168,7 +184,7 @@ form label {
 }
 
 footer {
-    background-color: #212529;
+    background-color: var(--texte);
     color: white;
     padding: 15px 20px;
     display: flex;
@@ -215,7 +231,7 @@ main h1 {
     background-color: #f8d7da;
     color: #842029;
     border: 1px solid #f5c2c7;
-    border-left: 5px solid #dc3545;
+    border-left: 5px solid var(--danger);
 }
 
 .alerte-danger .alerte-titre {
@@ -263,7 +279,7 @@ main h1 {
 
 .champ input {
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid #6B7280;
     border-radius: 5px;
     font-size: 16px;
 }
@@ -314,7 +330,7 @@ main h1 {
 .champ-recherche input, .champ-centre input, .champ-centre select {
     width: 100%;
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid #6B7280;
     border-radius: 6px;
     box-sizing: border-box;
 }
@@ -332,7 +348,7 @@ main h1 {
 .bouton-connexion, .bouton-inscription {
     width: 100%;
     padding: 10px;
-    background-color: #0d6efd;
+    background-color: var(--action);
     color: white;
     border: none;
     border-radius: 5px;
@@ -341,7 +357,7 @@ main h1 {
 }
 
 .bouton-connexion:hover, .bouton-inscription:hover {
-    background-color: #0b5ed7;
+    background-color: var(--action-hover);
 }
 
 .champ input, .champ select {
@@ -351,13 +367,13 @@ main h1 {
 
 .champ select {
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid #6B7280;
     border-radius: 5px;
     font-size: 16px;
 }
 
 .champ input:focus, .champ select:focus {
-    outline: 2px solid var(--refuge);
+    outline: 2px solid var(--action);
     outline-offset: 1px;
 }
 
@@ -378,16 +394,16 @@ main h1 {
 
 .bouton-enregistrer {
     padding: 10px 18px;
-    background-color: var(--refuge);
+    background-color: var(--action);
     color: white;
-    border: 1px solid var(--refuge);
+    border: 1px solid var(--action);
     border-radius: 5px;
     font-size: 15px;
     cursor: pointer;
 }
 
 .bouton-enregistrer:hover {
-    background-color: var(--refuge-hover);
+    background-color: var(--action-hover);
 }
 
 /* ==========================================================
@@ -474,11 +490,11 @@ main h1 {
 }
 
 .bloc-danger {
-    border-color: #dc3545;
+    border-color: var(--danger);
 }
 
 .bloc-danger h2 {
-    color: #dc3545;
+    color: var(--danger);
 }
 
 /* Statut (pastille d'état) */
@@ -498,7 +514,7 @@ main h1 {
 }
 
 .ancienne {
-    color: #dc3545;
+    color: var(--danger);
 }
 
 .information-ancienne {
@@ -540,13 +556,13 @@ main h1 {
 .lien-centre {
     display: inline-block;
     padding: 8px 12px;
-    border: 1px solid var(--refuge);
+    border: 1px solid var(--action);
     border-radius: 6px;
-    color: var(--refuge);
+    color: var(--action);
 }
 
 .lien-centre:hover {
-    background-color: var(--refuge);
+    background-color: var(--action);
     color: white;
 }
 
@@ -580,7 +596,7 @@ main h1 {
 }
 
 .tableau tbody tr:hover {
-    background-color: #f1e5e1;
+    background-color: #FDF0D5;
 }
 
 .barre-actions {
@@ -639,55 +655,54 @@ main h1 {
 }
 
 .bouton-principal {
-    background-color: var(--refuge);
-    border: 1px solid var(--refuge);
+    background-color: var(--action);
+    border: 1px solid var(--action);
     color: white;
 }
 
 .bouton-principal:hover {
-    background-color: var(--refuge-hover);
+    background-color: var(--action-hover);
 }
 
 .bouton-contour {
     background-color: white;
-    border: 1px solid var(--refuge);
-    color: var(--refuge);
+    border: 1px solid var(--action);
+    color: var(--action);
 }
 
 .bouton-contour:hover {
-    background-color: #f8f1e8;
+    background-color: #FDF0D5;
 }
 
 .bouton-contour-danger {
     background-color: white;
-    border: 1px solid #dc3545;
-    color: #dc3545;
+    border: 1px solid var(--danger);
+    color: var(--danger);
 }
 
 .bouton-contour-danger:hover {
-    background-color: #dc3545;
+    background-color: var(--danger);
     color: white;
 }
 
 .bouton-danger, .bouton-confirmer {
-    background-color: #dc3545;
-    border: 1px solid #dc3545;
+    background-color: var(--danger);
+    border: 1px solid var(--danger);
     color: white;
 }
 
 .bouton-danger:hover, .bouton-confirmer:hover {
-    background-color: #b02a37;
+    background-color: #7F1414;
 }
 
 .bouton-alerte {
-    background-color: #fd7e14;
-    border: 1px solid #fd7e14;
-    color: #212529;
+    background-color: var(--accent);
+    border: 1px solid var(--accent);
+    color: var(--texte);
 }
 
 .bouton-alerte:hover {
-    background-color: #e8590c;
-    color: white;
+    background-color: #E0A020;
 }
 
 /* Formulaires */
@@ -708,7 +723,7 @@ main h1 {
 .champ textarea {
     width: 100%;
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid #6B7280;
     border-radius: 5px;
     font-family: inherit;
     font-size: 16px;
@@ -716,7 +731,7 @@ main h1 {
 }
 
 .champ textarea:focus {
-    outline: 2px solid var(--refuge);
+    outline: 2px solid var(--action);
     outline-offset: 1px;
 }
 
@@ -735,7 +750,7 @@ main h1 {
 .champ-case input {
     width: 18px;
     height: 18px;
-    accent-color: var(--refuge);
+    accent-color: var(--action);
     cursor: pointer;
 }
 
