@@ -18,6 +18,7 @@
 
 .consentement input {
     margin-top: 5px;
+    accent-color: var(--action);
 }
 
 .consentement label {
