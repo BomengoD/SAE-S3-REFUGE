@@ -23,8 +23,12 @@
 
 .bouton-secondaire {
     background-color: white;
-    color: var(--refuge);
-    border: 1px solid var(--refuge);
+    color: var(--action);
+    border: 1px solid var(--action);
+}
+
+.bouton-secondaire:hover {
+    background-color: #FDF0D5;
 }
 
 .liste-alertes {
@@ -37,7 +41,7 @@
     background-color: #ffe5d0;
     color: #7a2e00;
     border: 1px solid #fd9843;
-    border-left: 5px solid #fd7e14;
+    border-left: 5px solid #fd9843;
 }
 
 .alerte-warning {
