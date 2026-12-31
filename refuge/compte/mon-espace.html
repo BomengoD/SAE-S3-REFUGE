@@ -1,3 +1,9 @@
+<?php
+declare(strict_types=1);
+require __DIR__ . '/../auth_core.php';
+require_role(['Enregistré']);
+$csrf = csrf_token();
+?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -8,10 +14,8 @@
     <link href="../css/style.css" rel="stylesheet">
     <link href="../css/compte/mon_espace.css" rel="stylesheet">
 </head>
-
 <body>
-    <a class="lien-accessibilite" href="#contenu"> Aller au contenu
-    </a>
+    <a class="lien-accessibilite" href="#contenu">Aller au contenu</a>
     <nav class="navigation">
         <a class="logo" href="../index.html">
             <i class="bi bi-fire"></i> REFUGE
@@ -24,8 +28,10 @@
                 <a href="../centres.html">Trouver un centre</a>
                 <a href="../alertes.html">Alertes</a>
                 <a href="../aide.html">Aide</a>
-                <a class="actif" href="../compte/mon-espace.html">Mon espace</a>
-                <a href="../connexion.html">Déconnexion</a>
+                <a class="actif" href="mon-espace.php">Mon espace</a>
+                <form method="post" action="../deconnexion.php" style="margin:0;">
+                    <button type="submit" style="background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;">Déconnexion</button>
+                </form>
             </div>
         </details>
 
@@ -37,8 +43,10 @@
         </div>
 
         <div class="compte">
-            <a class="actif" href="../compte/mon-espace.html">Mon espace</a>
-            <a href="../connexion.html">Déconnexion</a>
+            <a class="actif" href="mon-espace.php">Mon espace</a>
+            <form method="post" action="../deconnexion.php" style="display:inline;margin:0;">
+                <button type="submit" style="background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;">Déconnexion</button>
+            </form>
         </div>
     </nav>
 
@@ -46,19 +54,19 @@
         <h1>Mon espace</h1>
 
         <div class="espace-grille">
-            <a class="espace-carte" href="zones.html">
+            <a class="espace-carte" href="zones.php">
                 <i class="bi bi-geo-alt"></i>
                 <h2>Mes zones d'intérêt</h2>
             </a>
-            <a class="espace-carte" href="favoris.html">
+            <a class="espace-carte" href="favoris.php">
                 <i class="bi bi-star"></i>
                 <h2>Mes centres mémorisés</h2>
             </a>
-            <a class="espace-carte" href="besoins.html">
+            <a class="espace-carte" href="besoins.php">
                 <i class="bi bi-person-heart"></i>
                 <h2>Mes besoins particuliers</h2>
             </a>
-            <a class="espace-carte" href="mon-compte.html">
+            <a class="espace-carte" href="mon-compte.php">
                 <i class="bi bi-gear"></i>
                 <h2>Gérer mon compte</h2>
             </a>
