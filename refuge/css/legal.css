@@ -6,6 +6,7 @@
 .section-legal h2 {
     font-size: 20px;
     font-weight: bold;
+    color: var(--refuge);
     margin-bottom: 15px;
 }
 
