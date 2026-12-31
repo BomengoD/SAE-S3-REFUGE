@@ -1,0 +1,95 @@
+(function (global) {
+    'use strict';
+
+    const BASE_API = 'api';
+
+    function construireUrl(chemin, parametres) {
+        if (!parametres) {
+            return chemin;
+        }
+        const query = new URLSearchParams();
+        Object.entries(parametres).forEach(([cle, valeur]) => {
+            if (valeur === undefined || valeur === null || valeur === '' || valeur === false) {
+                return;
+            }
+            query.append(cle, valeur === true ? '1' : String(valeur));
+        });
+        const chaine = query.toString();
+        return chaine ? `${chemin}?${chaine}` : chemin;
+    }
+
+    async function requeteJson(url) {
+        const reponse = await fetch(url, {
+            method: 'GET',
+            headers: { Accept: 'application/json' },
+            cache: 'no-store',
+        });
+
+        let donnees = null;
+        const typeContenu = reponse.headers.get('Content-Type') || '';
+        if (typeContenu.includes('application/json')) {
+            try {
+                donnees = await reponse.json();
+            } catch (_) {
+                donnees = null;
+            }
+        }
+
+        if (!reponse.ok) {
+            const message = (donnees && donnees.erreur)
+                ? donnees.erreur
+                : `Erreur serveur (${reponse.status})`;
+            throw new Error(message);
+        }
+
+        if (donnees === null) {
+            throw new Error('Réponse invalide du serveur.');
+        }
+
+        return donnees;
+    }
+
+    /**
+     * Récupère la liste des centres (tous les filtres sont optionnels).
+     * Filtres acceptés : commune, etat, pmr, animaux, restauration, sanitaires, ouvert_uniquement, lat, lon
+     */
+    async function getCentres(filtres = {}) {
+        const url = construireUrl(`${BASE_API}/centres.php`, filtres);
+        const donnees = await requeteJson(url);
+        return Array.isArray(donnees.centres) ? donnees.centres : [];
+    }
+
+    /**
+     * Récupère le détail d'un centre par son identifiant numérique (pour centre.html?id=...).
+     */
+    async function getCentre(id) {
+        const url = construireUrl(`${BASE_API}/centres.php`, { id });
+        const donnees = await requeteJson(url);
+        return donnees.centre || null;
+    }
+
+    /**
+     * Récupère les alertes actives et les zones d'incidents en cours.
+     */
+    async function getAlertes() {
+        const donnees = await requeteJson(`${BASE_API}/alertes.php`);
+        return {
+            alertes: Array.isArray(donnees.alertes) ? donnees.alertes : [],
+            zones_incidents: Array.isArray(donnees.zones_incidents) ? donnees.zones_incidents : [],
+        };
+    }
+
+    /**
+     * Récupère l'état de session de l'utilisateur connecté.
+     */
+    async function getEtatCompte() {
+        return requeteJson('etat.php');
+    }
+
+    global.RefugeAPI = {
+        getCentres,
+        getCentre,
+        getAlertes,
+        getEtatCompte,
+    };
+})(window);
